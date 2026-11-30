@@ -1,0 +1,11 @@
+/DefaultBuild/*
+!/DefaultBuild/Sample_Project_RH850_S1_UART_Transfer.hex
+/tmp/
+*.mtud
+*.log
+/QualityReport*
+
+/docs/internal/
+/github_push.bat
+/AGENTS.md
+*.rcpe
