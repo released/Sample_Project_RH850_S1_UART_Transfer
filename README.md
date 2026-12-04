@@ -128,3 +128,10 @@ Format examples and the mode table are described in the
 - `z` or `Z` requests a normal MCU reset after the current reply completes; I2C includes final NACK/STOP.
 - Foreground RX/TX traces show16-bit sequence, command, length and complete validated payload. `LOG_DROP` counts discarded text records.
 - G16 services text from existing packet buffers for at most200ms before accepting another framed request; other MCUs use bounded snapshot queues.
+
+## Role and startup flow
+
+- Role: Transfer.
+- [RH850 / UART Boot/App flow and platform differences](https://released.github.io/slide_boot_loader_for_RH850/architecture.html#boot-flow-rh850-uart).
+- Transfer uses its own programmer HEX and has no Flash-update path.
+- Boot and App must retain matching image and IRQ contracts.

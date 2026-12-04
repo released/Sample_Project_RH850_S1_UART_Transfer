@@ -109,3 +109,10 @@ Format 範例與 mode table 見 [RH850 Log 指南](https://released.github.io/sl
 - `z` 或 `Z` 在目前回覆完成後要求一般 MCU reset。I2C 的完成條件包含最後 NACK／STOP。
 - 前景 RX／TX trace 顯示 16-bit sequence、command、length 與完整有效 payload。`LOG_DROP` 計算丟棄的文字記錄。
 - G16 在接受下一個 framed request 前，最多使用既有 packet buffer 服務文字 200 ms。其他 MCU 使用有界 snapshot queue。
+
+## 角色與啟動流程
+
+- 角色：Transfer。
+- [RH850／UART Boot／App 流程與平台差異](https://released.github.io/slide_boot_loader_for_RH850/architecture.html#boot-flow-rh850-uart)。
+- Transfer 使用自己的 programmer HEX，不進入 Flash 更新路徑。
+- Boot 與 App 維持配對的映像及 IRQ 契約。
